@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currently, you are working at a dynamic tech company. <br>where you contribute your expertise in software development <br>and project management. <br>Your skills include proficiency in programming languages<br> such as Python and Java, along with a strong background in <br>data analysis and machine learning. <br>You thrive in collaborative environments, often leading teams to <br>innovate and solve complex challenges. Your passion for technology<br> drives you to stay updated with the latest industry trends and advancements.
+Currently, you are working at a dynamic tech company. where you contribute your expertise in software development and project management. <br>Your skills include proficiency in programming languages such as Python and Java, along with a strong background in data analysis and machine learning. <br>You thrive in collaborative environments, often leading teams to innovate and solve complex challenges. <br>Your passion for technology drives you to stay updated with the latest industry trends and advancements.
 
 
 ## 🌐 Socials:
